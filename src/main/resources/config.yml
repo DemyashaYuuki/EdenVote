@@ -1,0 +1,33 @@
+candidates:
+  - name: deadfier
+    display: '&e-deadfier'
+  - name: S_D_S
+    display: '&b-S_D_S'
+  - name: Nolked
+    display: '&a-Nolked'
+  - name: Cursed_Fink
+    display: '&c-Cursed_Fink'
+
+menu:
+  title: '&8Голосование за главу'
+  candidate-lore:
+    - '&7Нажмите, чтобы отдать голос.'
+    - '&cПереголосовать нельзя.'
+  already-voted-item-name: '&cВы уже проголосовали'
+  already-voted-item-lore: '&7Ваш голос уже сохранён: &f%candidate%'
+
+voting-block:
+  default-head-owner: deadfier
+  item-name: '&6Блок голосования'
+  item-lore:
+    - '&7Поставьте этот блок в нужном месте.'
+    - '&7ПКМ по нему открывает меню &e/vote&7.'
+    - '&7Сломать можно только в креативе.'
+  name-tag: '&eВыбери главу'
+  name-tag-height: 1.35
+
+messages:
+  vote-success: '&aВаш голос за &f%candidate% &aуспешно сохранён.'
+  vote-failed: '&cНе удалось сохранить голос.'
+  already-voted: '&cВы уже проголосовали в этом раунде.'
+  block-break-denied: '&cЭтот блок можно сломать только в креативе.'

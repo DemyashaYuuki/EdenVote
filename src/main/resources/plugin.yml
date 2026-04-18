@@ -1,0 +1,28 @@
+name: ElectionVote
+version: '1.0.0'
+main: com.demyasha.electionvote.ElectionVotePlugin
+description: Voting plugin with GUI, voting block, statistics and runoff round.
+authors: [DemyashaYuuki]
+api-version: '1.21'
+softdepend: [PlaceholderAPI]
+commands:
+  vote:
+    description: Open the vote menu or use admin subcommands.
+    usage: /vote
+    permission: electionvote.use
+permissions:
+  electionvote.use:
+    description: Allows player to use /vote.
+    default: true
+  electionvote.stats:
+    description: Allows viewing voting statistics.
+    default: op
+  electionvote.giveblock:
+    description: Allows giving the voting block.
+    default: op
+  electionvote.runoff:
+    description: Allows starting the runoff round.
+    default: op
+  electionvote.reload:
+    description: Allows reloading the plugin config.
+    default: op
